@@ -1,0 +1,14 @@
+{
+  "name": "hris-postgres-connector",
+  "config": {
+    "connector.class": "io.debezium.connector.postgresql.PostgresConnector",
+    "plugin.name": "pgoutput",
+    "database.hostname": "host.docker.internal",
+    "database.port": "5432",
+    "database.user": "debezium",
+    "database.password": "debezium",
+    "database.dbname": "hris",
+    "database.server.name": "postgres",
+    "table.include.list": "public.employees"
+  }
+}
